@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CineMatch Pro - Cadastro</title>
+
+    <meta name="description"
+          content="Cadastro de filmes favoritos com trailers e estatísticas">
+
+    <meta name="author"
+          content="Laura Almeida">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header>
+
+<!-- INÍCIO DA NAVEGAÇÃO >⩊< -->
+
+    <nav>
+
+        <div class="logo-area">
+
+            <img
+                src="img/logo.png"
+                alt="Logo CineMatch Pro">
+
+            <div>
+                <h1>CineMatch Pro</h1>
+            </div>
+
+        </div>
+
+        <ul>
+
+            <li><a href="index.html">Cadastro</a></li>
+
+            <li><a href="catalogo.html">Catálogo</a></li>
+
+            <li>
+                <a href="https://www.imdb.com/chart/top/"
+                   target="_blank">
+                    Sugestões
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+<!-- FIM DA NAVEGAÇÃO >⩊< -->
+
+</header>
+
+<main>
+    <section class="form-container">
+
+        <h2>Cadastrar Filme</h2>
+
+
+        <!-- INIÍCIO DO FORMULÁRIO  >⩊< -->
+        <form id="filmeForm">
+            <label for="titulo">Título</label>
+            <input
+                type="text"
+                id="titulo"
+                placeholder="Ex: Interestelar"
+                required>
+
+            <label for="genero">Gênero</label>
+            <input
+                type="text"
+                id="genero"
+                placeholder="Ex: Ficção Científica"
+                required>
+
+            <label for="duracao">Duração (min)</label>
+            <input
+                type="number"
+                id="duracao"
+                placeholder="Ex: 169"
+                required>
+
+            <label for="capa">URL da Capa</label>
+            <input
+                type="url"
+                id="capa"
+                placeholder="https://..."
+                required>
+
+            <label for="trailer">ID do YouTube</label>
+            <input
+                type="text"
+                id="trailer"
+                placeholder="zSWdZVtXT7E"
+                required>
+
+            <button type="submit">
+                Salvar Filme
+            </button>
+        </form>
+        <!-- FIM DO FORMULÁRIO  >⩊< -->
+    </section>
+</main>
+
+<footer>
+    <p>CineMatch Pro • Desenvolvido por Laura Almeida</p>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
